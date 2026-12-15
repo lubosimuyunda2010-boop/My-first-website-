@@ -1,0 +1,15 @@
+body {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+}
+h1 {
+  color: yellow;
+}
+button {
+  background-color: yellow;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+}
